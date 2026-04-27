@@ -110,16 +110,6 @@ preprocessing = ColumnTransformer([
 
 ---
 
-## 🔮 Future Improvements  
-
-- Apply **SMOTE (oversampling)**  
-- Hyperparameter tuning  
-- ROC-AUC optimization  
-- Deploy using Flask / FastAPI  
-- Build frontend UI  
-
----
-
 ## 🛠️ Tech Stack  
 
 - Python  
@@ -133,10 +123,9 @@ preprocessing = ColumnTransformer([
 ## ▶️ How to Run  
 
 ```bash
-git clone https://github.com/your-username/diabetes-prediction.git
-cd diabetes-prediction
-pip install -r requirements.txt
-jupyter notebook
+git clone https://github.com/your-username/diabetes-ML.git
+cd diabetes-ML
+uv sync
 ```
 
 ---
@@ -148,22 +137,9 @@ ML_Project/
 │── diabetes.csv
 │── project.ipynb
 │── main.py
-│── requirements.txt
+│── pyproject.toml
 │── README.md
 ```
-
----
-
-## 🤝 Contributing  
-
-Contributions are welcome!  
-Feel free to fork and submit a PR.
-
----
-
-## 📜 License  
-
-This project is licensed under the MIT License.
 
 ---
 
